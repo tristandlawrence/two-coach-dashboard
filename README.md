@@ -7,4 +7,4 @@ Code and instructions only: personal data is kept out of this repo (see RUNBOOK.
 - `docs/`: requirements, coach rules and trial tests.
 - `daily.py`: runs `ingest.py` → `engine.py` → `analyse.py` → `trends.py` → `sleep_phases.py` → `focus_check.py`.
 
-Expects `data/`, `dash/` and `raw/` from the data bundle (`two-coach-data.zip`). Needs Python 3 with pandas and numpy.
+Expects `data/`, `dash/` and `raw/` alongside the code. On Tristan's Mac they are symlinks into his personal OneDrive (see RUNBOOK.md). Needs Python 3 with pandas and numpy.
