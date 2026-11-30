@@ -1,5 +1,6 @@
-raw/
-data/
-dash/
+# Data lives outside the repo (often symlinked from a synced folder)
+raw
+data
+dash
 __pycache__/
 *.zip
