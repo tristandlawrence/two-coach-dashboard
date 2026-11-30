@@ -1,0 +1,5 @@
+raw/
+data/
+dash/
+__pycache__/
+*.zip
