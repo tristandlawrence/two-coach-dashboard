@@ -10,12 +10,14 @@ plus `two-coach-data.zip`, the copy exchanged with each run). His local clone at
 
 Start of a run (needs that OneDrive folder connected to the session; ask for it with
 `device_request_folder_access` if it isn't):
-1. With `device_bash`: `cd ~/mnt/OneDrive-Personal/two-coach-dashboard-data && rm -f two-coach-data.zip && zip -qr two-coach-data.zip data dash raw`.
+1. With `device_bash`: `python3 ~/mnt/code/two-coach-dashboard/sync_data.py pack ~/mnt/OneDrive-Personal/two-coach-dashboard-data`
+   (connect `~/code` too, or paste the script inline; it never deletes, which the Mac's shell can't do without approval).
 2. `device_stage_files` that zip, then unzip it into the repo root here.
 
 End of a run:
 1. Zip `data dash raw` as `two-coach-data.zip`, `device_commit_files` it over the OneDrive copy.
-2. With `device_bash` in that folder: `unzip -q -o two-coach-data.zip`.
+2. With `device_bash`: `python3 ~/mnt/code/two-coach-dashboard/sync_data.py unpack ~/mnt/OneDrive-Personal/two-coach-dashboard-data`
+   (not `unzip -o`, which needs delete permission and fails).
 If the Mac can't be reached, use a `two-coach-data.zip` Tristan attaches instead, and send the
 updated zip back with SendUserFile.
 Never commit or push anything under `data/`, `dash/` or `raw/`.
